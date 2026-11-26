@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "real-time-driver-drowsiness-detector"
+version = "1.0.0"
+description = "Real-time driver drowsiness detection using facial landmarks"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "opencv-python==4.7.0.72",
+    "imutils==0.5.4",
+    "dlib==19.24.0",
+    "numpy<2",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
